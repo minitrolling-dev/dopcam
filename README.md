@@ -10,11 +10,11 @@ Android-приложение публикуется в RuStore.
 
 | Файл | Что это |
 | --- | --- |
-| **[PhoneCam-Setup-1.1.1.exe](../../releases/latest/download/PhoneCam-Setup-1.1.1.exe)** | Установщик для Windows 10/11, 64-бит |
-| **[PhoneCam-1.1.1-full.zip](../../releases/latest/download/PhoneCam-1.1.1-full.zip)** | Всё сразу: установщик, скриншоты, описание, политика, лицензии |
-| **[SHA256SUMS.txt](../../releases/latest/download/SHA256SUMS.txt)** | Контрольные суммы файлов |
+| **[PhoneCam-Setup-1.1.1.exe](https://github.com/minitrolling-dev/phonecam/releases/latest/download/PhoneCam-Setup-1.1.1.exe)** | Установщик для Windows 10/11, 64-бит |
+| **[PhoneCam-1.1.1-full.zip](https://github.com/minitrolling-dev/phonecam/releases/latest/download/PhoneCam-1.1.1-full.zip)** | Всё сразу: установщик, скриншоты, описание, политика, лицензии |
+| **[SHA256SUMS.txt](https://github.com/minitrolling-dev/phonecam/releases/latest/download/SHA256SUMS.txt)** | Контрольные суммы файлов |
 
-Все файлы и список ассетов — на странице **[последнего релиза](../../releases/latest)**.
+Все файлы и список ассетов — на странице **[последнего релиза](https://github.com/minitrolling-dev/phonecam/releases/latest)**.
 
 > Установщик не подписан сертификатом Microsoft, поэтому SmartScreen может
 > показать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае»
@@ -52,7 +52,7 @@ QR-код с вкладки USB.
 никуда не отправляются. Запрашиваются только камера, микрофон и уведомление о
 работе трансляции.
 
-Подробнее — в [политике конфиденциальности](privacy.html).
+Подробнее — в [политике конфиденциальности](https://minitrolling-dev.github.io/phonecam/privacy.html).
 
 ## Ссылки
 
