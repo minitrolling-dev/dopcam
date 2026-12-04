@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhoneCam — телефон как веб-камера для компьютера</title>
+<meta name="description" content="PhoneCam превращает телефон в веб-камеру и микрофон для Windows. Видео 1080p по локальной сети или USB-кабелю, без интернета, рекламы и аккаунтов.">
+<meta property="og:title" content="PhoneCam — телефон как веб-камера для компьютера">
+<meta property="og:description" content="Видео 1080p и звук с телефона в Zoom, Discord, Telegram. Работает по Wi-Fi и по USB-кабелю. Бесплатно, без рекламы.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon-512.png">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="draft-banner" id="draft-banner" hidden>
+  <strong>Черновик.</strong> Заполните <code>docs/site-config.js</code>
+  (репозиторий, ФИО/наименование, email) перед публикацией.
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="assets/icon-512.png" alt="" width="34" height="34">
+      PhoneCam
+    </a>
+    <nav class="links" aria-label="Навигация">
+      <a href="#features">Возможности</a>
+      <a href="#download">Скачать</a>
+      <a href="#faq">Вопросы</a>
+      <a href="privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" style="border-top:0">
+      <div>
+        <span class="kicker">Windows + Android</span>
+        <h1>Телефон как <span>веб-камера</span> для компьютера</h1>
+        <p class="lead">
+          Видео 1080p и звук с телефона в Zoom, Discord, Telegram, OBS и браузере.
+          Через Wi-Fi или USB-кабель, без интернета, рекламы и аккаунтов.
+        </p>
+        <div class="actions">
+          <a class="btn" id="download-btn" href="#download">Скачать для Windows</a>
+          <a class="btn secondary" id="rustore-btn" href="#download" hidden>PhoneCam в RuStore</a>
+        </div>
+        <p class="meta">
+          Windows 10/11 · Android 8.0+ · версия <code id="version">1.1.0</code> · бесплатно
+        </p>
+      </div>
+      <div class="hero-art">
+        <img src="assets/screens/01-streaming.png" alt="Экран трансляции PhoneCam на телефоне" width="1080" height="1920" loading="eager">
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Что умеет</h2>
+      <p class="section-lead">Одно приложение для телефона и компьютера: подключение, управление и запись.</p>
+      <div class="grid three">
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">◉</div>
+          <h3>1080p без задержек</h3>
+          <p>WebRTC с адаптивным битрейтом и шифрованием DTLS-SRTP. Задержка около 100 мс.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">⌁</div>
+          <h3>Wi-Fi или USB</h3>
+          <p>Обычно хватает локальной сети. Если VPN заворачивает трафик — подключайтесь кабелем.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">▣</div>
+          <h3>Виртуальная камера</h3>
+          <p>Встроенная камера Softcam и вывод звука в VB-CABLE для любых программ звонков.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">⌗</div>
+          <h3>Подключение по QR</h3>
+          <p>Адрес и PIN подставляются автоматически. Автопоиск компьютера в сети по UDP.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">✚</div>
+          <h3>Несколько телефонов</h3>
+          <p>Видеостена из плиток, снимки, запись в WebM, полноэкранный режим и поверх окон.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">⛨</div>
+          <h3>Только локальная сеть</h3>
+          <p>Нет серверов, телеметрии и рекламы. PIN-код и закрепление сертификата защищают подключение.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <h2>Скачать</h2>
+      <p class="section-lead">Компьютерная часть — установщик для Windows. Телефонная часть — приложение из RuStore или страница в браузере телефона.</p>
+      <div class="grid two">
+        <div class="card">
+          <span class="num">01 / ПК</span>
+          <h3>PhoneCam для Windows</h3>
+          <p>Установщик <code id="asset-name">PhoneCam-Setup-1.1.0.exe</code>. Windows 10/11, 64-бит.</p>
+          <p style="margin-top:14px">
+            <a class="btn" id="pc-download" href="#">Скачать установщик</a>
+          </p>
+          <p class="meta">SHA-256 и размер — в файле <a id="checksums-link" href="#">SHA256SUMS.txt</a>.</p>
+        </div>
+        <div class="card">
+          <span class="num">02 / ТЕЛЕФОН</span>
+          <h3>PhoneCam для Android</h3>
+          <p>Android 8.0 и новее. Скачайте из RuStore либо откройте страницу телефона по QR-коду из окна ПК — установка не нужна.</p>
+          <p style="margin-top:14px">
+            <a class="btn" id="rustore-card" href="#" hidden>Открыть в RuStore</a>
+            <a class="btn secondary" id="apk-download" href="#" hidden>Скачать APK напрямую</a>
+            <span id="rustore-pending">Ссылка на RuStore появится после публикации.</span>
+          </p>
+        </div>
+      </div>
+      <p class="notice" style="margin-top:22px">
+        <strong>Установщик не подписан сертификатом Microsoft.</strong>
+        Windows SmartScreen может показать предупреждение — это ожидаемо для небольших проектов.
+        Сверьте SHA-256 файла с указанным в контрольных суммах.
+      </p>
+    </section>
+
+    <section id="how">
+      <h2>Как подключить</h2>
+      <p class="section-lead">Четыре шага, всё в одной локальной сети.</p>
+      <div class="grid two">
+        <div class="card"><span class="num">ШАГ 1</span><h3>Запустите ПК-часть</h3><p>Откройте PhoneCam на компьютере и разрешите доступ в частных сетях, если спросит брандмауэр Windows.</p></div>
+        <div class="card"><span class="num">ШАГ 2</span><h3>Отсканируйте QR</h3><p>В приложении на телефоне нажмите «Сканировать QR-код» и наведите камеру на код в окне ПК.</p></div>
+        <div class="card"><span class="num">ШАГ 3</span><h3>Выберите камеру</h3><p>Основная или фронтальная, вспышка, микрофон и качество 720p/1080p — на телефоне или прямо на ПК.</p></div>
+        <div class="card"><span class="num">ШАГ 4</span><h3>Транслируйте</h3><p>Нажмите «Начать трансляцию». Для звонков включите «Виртуальную камеру» и выберите Softcam.</p></div>
+      </div>
+    </section>
+
+    <section id="screens">
+      <h2>Скриншоты</h2>
+      <p class="section-lead">Реальные экраны приложения на телефоне.</p>
+      <div class="gallery">
+        <img src="assets/screens/02-connect.png" alt="Экран подключения к компьютеру" loading="lazy">
+        <img src="assets/screens/03-manual.png" alt="Ручной ввод адреса и PIN" loading="lazy">
+        <img src="assets/screens/04-controls.png" alt="Панель управления камерой" loading="lazy">
+        <img src="assets/screens/05-private.png" alt="Экран с подсказкой о приватности" loading="lazy">
+        <img src="assets/screens/01-streaming.png" alt="Трансляция запущена" loading="lazy">
+      </div>
+      <p class="meta" style="margin-top:12px">
+        Все кадры сделаны в Android-приложении. Полный набор для RuStore —
+        в папке <code>docs/assets/screens/</code>.
+      </p>
+    </section>
+
+    <section id="faq">
+      <h2>Частые вопросы</h2>
+      <details>
+        <summary>Нужен ли интернет?</summary>
+        <p>Нет. Телефон и компьютер общаются напрямую по локальной сети или через USB-кабель. Внешние серверы не используются.</p>
+      </details>
+      <details>
+        <summary>Почему Windows показывает предупреждение при установке?</summary>
+        <p>Установщик не подписан платным сертификатом Microsoft. Нажмите «Подробнее» → «Выполнить в любом случае» и сверьте SHA-256 файла.</p>
+      </details>
+      <details>
+        <summary>Можно ли использовать как камеру в Discord или Zoom?</summary>
+        <p>Да. Включите «Виртуальную камеру» в окне PhoneCam и выберите в программе звонка камеру Softcam. Звук идёт через VB-CABLE.</p>
+      </details>
+      <details>
+        <summary>Что делать, если включён VPN?</summary>
+        <p>Полнотуннельный VPN может блокировать локальную сеть. Включите «Режим USB» на ПК, подключите телефон кабелем с включённой отладкой по USB и отсканируйте QR-код с вкладки USB.</p>
+      </details>
+      <details>
+        <summary>Приложение бесплатное?</summary>
+        <p>Да, без рекламы, подписок и встроенных покупок.</p>
+      </details>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <span>© <span id="year">2026</span> PhoneCam. Бесплатно, без рекламы и аккаунтов.</span>
+    <span>
+      <a href="privacy.html">Политика конфиденциальности</a> ·
+      <a href="https://github.com/" id="repo-link" rel="noopener">GitHub</a>
+    </span>
+  </div>
+</footer>
+
+<script src="site-config.js"></script>
+<script>
+(function () {
+  var cfg = window.PHONECAM || {};
+  var base = "https://github.com/" + cfg.repo + "/releases/download/v" + cfg.version + "/";
+
+  function setText(id, value) {
+    var el = document.getElementById(id);
+    if (el && value) el.textContent = value;
+  }
+
+  setText("version", cfg.version);
+  setText("asset-name", cfg.assetName);
+  setText("year", new Date().getFullYear());
+
+  var downloadBtn = document.getElementById("download-btn");
+  var pcDownload = document.getElementById("pc-download");
+  var checksums = document.getElementById("checksums-link");
+  var repoLink = document.getElementById("repo-link");
+  var rustoreBtn = document.getElementById("rustore-btn");
+  var rustoreCard = document.getElementById("rustore-card");
+  var rustorePending = document.getElementById("rustore-pending");
+  var apkDownload = document.getElementById("apk-download");
+
+  if (cfg.repo && cfg.repo !== "USER/REPO") {
+    var assetUrl = base + encodeURIComponent(cfg.assetName);
+    pcDownload.href = assetUrl;
+    downloadBtn.href = assetUrl;
+    checksums.href = base + encodeURIComponent(cfg.checksumsName);
+    repoLink.href = "https://github.com/" + cfg.repo;
+    if (cfg.apkName) {
+      apkDownload.hidden = false;
+      apkDownload.href = base + encodeURIComponent(cfg.apkName);
+    }
+  } else {
+    pcDownload.href = "#download";
+    downloadBtn.href = "#download";
+  }
+
+  if (cfg.rustore) {
+    rustoreBtn.hidden = false;
+    rustoreBtn.href = cfg.rustore;
+    rustoreCard.hidden = false;
+    rustoreCard.href = cfg.rustore;
+    rustorePending.hidden = true;
+  }
+
+  // Show a visible warning while the site still has template placeholders,
+  // so a half-configured page is never published unnoticed.
+  var incomplete = (cfg.repo === "USER/REPO" || !cfg.repo ||
+    /УКАЖИТЕ/.test(cfg.operator || "") ||
+    /example\.com/.test(cfg.email || ""));
+  if (incomplete) {
+    var banner = document.getElementById("draft-banner");
+    if (banner) banner.hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
