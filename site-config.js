@@ -1,16 +1,16 @@
-﻿/*
- * Настройки страницы PhoneCam.
+/*
+ * Настройки страницы DopCam.
  * Заполните значения перед публикацией на GitHub Pages.
  * Этот файл не содержит секретов.
  */
-window.PHONECAM = {
+window.DOPCAM = {
   // Репозиторий GitHub в формате "владелец/репозиторий".
   // В него загружаются release-файлы и из него публикуется эта страница.
-  repo: "minitrolling-dev/phonecam",
+  repo: "minitrolling-dev/dopcam",
 
   // Версия установщика. Должна совпадать с именем файла в release.
   version: "1.1.1",
-  assetName: "PhoneCam-Setup-1.1.1.exe",
+  assetName: "DopCam-Setup-1.1.1.exe",
   // Android is distributed through RuStore only; the page never links an APK.
   apkName: "",
   checksumsName: "SHA256SUMS.txt",

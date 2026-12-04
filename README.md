@@ -1,4 +1,4 @@
-# PhoneCam
+# DopCam
 
 **Телефон как веб-камера и микрофон для компьютера.** Видео 1080p идёт с телефона
 на ПК по локальной сети: без интернета, облака, рекламы и аккаунтов.
@@ -10,11 +10,11 @@ Android-приложение публикуется в RuStore.
 
 | Файл | Что это |
 | --- | --- |
-| **[PhoneCam-Setup-1.1.1.exe](https://github.com/minitrolling-dev/phonecam/releases/latest/download/PhoneCam-Setup-1.1.1.exe)** | Установщик для Windows 10/11, 64-бит |
-| **[PhoneCam-1.1.1-full.zip](https://github.com/minitrolling-dev/phonecam/releases/latest/download/PhoneCam-1.1.1-full.zip)** | Всё сразу: установщик, скриншоты, описание, политика, лицензии |
-| **[SHA256SUMS.txt](https://github.com/minitrolling-dev/phonecam/releases/latest/download/SHA256SUMS.txt)** | Контрольные суммы файлов |
+| **[DopCam-Setup-1.1.1.exe](https://github.com/minitrolling-dev/dopcam/releases/latest/download/DopCam-Setup-1.1.1.exe)** | Установщик для Windows 10/11, 64-бит |
+| **[DopCam-1.1.1-full.zip](https://github.com/minitrolling-dev/dopcam/releases/latest/download/DopCam-1.1.1-full.zip)** | Всё сразу: установщик, скриншоты, описание, политика, лицензии |
+| **[SHA256SUMS.txt](https://github.com/minitrolling-dev/dopcam/releases/latest/download/SHA256SUMS.txt)** | Контрольные суммы файлов |
 
-Все файлы и список ассетов — на странице **[последнего релиза](https://github.com/minitrolling-dev/phonecam/releases/latest)**.
+Все файлы и список ассетов — на странице **[последнего релиза](https://github.com/minitrolling-dev/dopcam/releases/latest)**.
 
 > Установщик не подписан сертификатом Microsoft, поэтому SmartScreen может
 > показать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае»
@@ -22,7 +22,7 @@ Android-приложение публикуется в RuStore.
 
 ## Как подключить
 
-1. Установите PhoneCam на компьютер и запустите — появятся адрес, PIN и QR-код.
+1. Установите DopCam на компьютер и запустите — появятся адрес, PIN и QR-код.
    При первом запуске разрешите доступ в частных сетях для брандмауэра Windows.
 2. Установите приложение на телефон из RuStore, запустите его и подключите оба
    устройства к одной Wi-Fi сети.
@@ -52,10 +52,10 @@ QR-код с вкладки USB.
 никуда не отправляются. Запрашиваются только камера, микрофон и уведомление о
 работе трансляции.
 
-Подробнее — в [политике конфиденциальности](https://minitrolling-dev.github.io/phonecam/privacy.html).
+Подробнее — в [политике конфиденциальности](https://minitrolling-dev.github.io/dopcam/privacy.html).
 
 ## Ссылки
 
-- Сайт с описанием и скриншотами: <https://minitrolling-dev.github.io/phonecam/>
+- Сайт с описанием и скриншотами: <https://minitrolling-dev.github.io/dopcam/>
 - Android-приложение: RuStore (ссылка появится в карточке)
 - Поддержка: minitrolling@gmail.com
