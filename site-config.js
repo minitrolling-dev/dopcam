@@ -9,11 +9,11 @@ window.DOPCAM = {
   repo: "minitrolling-dev/dopcam",
 
   // Версия установщика. Должна совпадать с именем файла в release.
-  version: "1.1.5",
-  assetName: "DopCam-Setup-1.1.5.exe",
+  version: "1.1.6",
+  assetName: "DopCam-Setup-1.1.6.exe",
   // APK for direct download from the phone. Leave "" to hide the APK button
   // (for example while the app is only distributed through RuStore).
-  apkName: "DopCam-1.1.5.apk",
+  apkName: "DopCam-1.1.6.apk",
   checksumsName: "SHA256SUMS.txt",
 
   // Ссылка на карточку в RuStore (появится после публикации).
